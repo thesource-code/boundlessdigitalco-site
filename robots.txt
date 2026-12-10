@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boundlessdigitalco.com/sitemap.xml
