@@ -224,3 +224,22 @@ h1,h2{font-weight:700;text-transform:uppercase;line-height:.98;letter-spacing:.0
 .plate{transition:filter .3s}
 .pillar:hover{filter:drop-shadow(0 0 22px rgba(209,168,71,.12))}
 @media (max-width:720px){.btn--sm .long{display:none}.btn--sm .short{display:inline}.foot__brand br.d{display:none}}
+
+/* entry offer + custom request */
+.entry{--cc:clamp(18px,2vw,30px);margin-bottom:clamp(36px,4.4vw,64px);filter:drop-shadow(0 0 28px rgba(209,168,71,.07))}
+.entry .plate__in{background:radial-gradient(70% 120% at 100% 0,rgba(209,168,71,.10),transparent 60%),linear-gradient(160deg,#19191b,#131314)}
+.entry__grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,19vw,270px);gap:clamp(20px,3vw,56px);padding:clamp(28px,3.6vw,56px)}
+.entry .eyebrow{margin-bottom:clamp(14px,1.6vw,22px)}
+.entry__main h3{font-family:var(--disp);font-stretch:112.5%;font-weight:700;font-size:clamp(1.6rem,3vw,2.9rem);text-transform:uppercase;line-height:1;letter-spacing:.01em;margin-bottom:clamp(14px,1.4vw,22px)}
+.entry__main>p:not(.eyebrow){color:var(--mute);max-width:38em}
+.entry__btn{margin-top:clamp(24px,2.6vw,36px)}
+.custom{display:flex;align-items:center;justify-content:space-between;gap:clamp(24px,4vw,64px);margin-top:clamp(36px,4.4vw,64px);padding:clamp(28px,3vw,44px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line-2)}
+.custom__t h3{font-family:var(--disp);font-stretch:112.5%;font-weight:700;font-size:clamp(1.4rem,2.4vw,2.2rem);text-transform:uppercase;line-height:1.05;letter-spacing:.01em;margin-bottom:12px}
+.custom__t p{color:var(--mute);max-width:40em}
+.custom .btn{flex:none}
+@media (max-width:1020px){
+  .entry__grid{grid-template-columns:1fr}
+  .entry .svc__price{grid-column:1;border-left:0;border-top:1px solid var(--line);padding:18px 0 0;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+  .entry .svc__price small{flex-basis:100%}.entry .svc__price strong{margin:0}.entry .svc__price em{flex-basis:100%;margin-top:6px}
+  .custom{flex-direction:column;align-items:flex-start}
+}
